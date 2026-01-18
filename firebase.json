@@ -1,2 +1,28 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"flutter-instagram-clone-4894d","appId":"1:341936545194:android:230ae54bbbbaf3b0c0dfd3","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"flutter-instagram-clone-4894d","configurations":{"android":"1:341936545194:android:230ae54bbbbaf3b0c0dfd3","ios":"1:341936545194:ios:87c8233b6d758471c0dfd3","web":"1:341936545194:web:377bb9ac39c387fec0dfd3"}}}}}}
-
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "flutter-instagram-clone-483f5",
+          "appId": "1:223103978767:android:e8d8ecf67b7105f3f3027a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "flutter-instagram-clone-483f5",
+          "configurations": {
+            "android": "1:223103978767:android:e8d8ecf67b7105f3f3027a",
+            "ios": "1:223103978767:ios:8af76615c6609f1bf3027a",
+            "macos": "1:223103978767:ios:8af76615c6609f1bf3027a",
+            "web": "1:223103978767:web:e5741b3af5da9f18f3027a",
+            "windows": "1:223103978767:web:c0c91ca5787fa1e8f3027a"
+          }
+        }
+      }
+    }
+  },
+  "storage": {
+    "rules": "storage.rules"
+  }
+}

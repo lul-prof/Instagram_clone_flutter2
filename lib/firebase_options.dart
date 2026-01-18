@@ -25,15 +25,9 @@ class DefaultFirebaseOptions {
       case TargetPlatform.iOS:
         return ios;
       case TargetPlatform.macOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for macos - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return macos;
       case TargetPlatform.windows:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for windows - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return windows;
       case TargetPlatform.linux:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for linux - '
@@ -47,42 +41,46 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyBuOwc3WEyBGQ5oqB5NHJKZZQsPhXzC4I4',
-    appId: '1:341936545194:web:377bb9ac39c387fec0dfd3',
-    messagingSenderId: '341936545194',
-    projectId: 'flutter-instagram-clone-4894d',
-    authDomain: 'flutter-instagram-clone-4894d.firebaseapp.com',
-    storageBucket: 'flutter-instagram-clone-4894d.firebasestorage.app',
-    measurementId: 'G-TMM1YNS5C6',
+    apiKey: 'AIzaSyDiVEn6-JFoO7bBh2lTN_UVG2-a2ipNATE',
+    appId: '1:223103978767:web:e5741b3af5da9f18f3027a',
+    messagingSenderId: '223103978767',
+    projectId: 'flutter-instagram-clone-483f5',
+    authDomain: 'flutter-instagram-clone-483f5.firebaseapp.com',
+    storageBucket: 'flutter-instagram-clone-483f5.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyASOsWxXeck_9ENhOUbqpvnHJ_oraJrNQo',
-    appId: '1:341936545194:android:230ae54bbbbaf3b0c0dfd3',
-    messagingSenderId: '341936545194',
-    projectId: 'flutter-instagram-clone-4894d',
-    storageBucket: 'flutter-instagram-clone-4894d.firebasestorage.app',
+    apiKey: 'AIzaSyA9P3IrkddJ8q7_DxPKYkCPL520jsG6p-g',
+    appId: '1:223103978767:android:e8d8ecf67b7105f3f3027a',
+    messagingSenderId: '223103978767',
+    projectId: 'flutter-instagram-clone-483f5',
+    storageBucket: 'flutter-instagram-clone-483f5.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyB9_6rmLUcvb9NPPR433XF0DH-gSYjNYO8',
-    appId: '1:341936545194:ios:87c8233b6d758471c0dfd3',
-    messagingSenderId: '341936545194',
-    projectId: 'flutter-instagram-clone-4894d',
-    storageBucket: 'flutter-instagram-clone-4894d.firebasestorage.app',
+    apiKey: 'AIzaSyDJ57hapbHHplanArbzCExasojajX1ErSc',
+    appId: '1:223103978767:ios:8af76615c6609f1bf3027a',
+    messagingSenderId: '223103978767',
+    projectId: 'flutter-instagram-clone-483f5',
+    storageBucket: 'flutter-instagram-clone-483f5.firebasestorage.app',
     iosBundleId: 'com.example.instagramCloneFlutter',
   );
+
+  static const FirebaseOptions macos = FirebaseOptions(
+    apiKey: 'AIzaSyDJ57hapbHHplanArbzCExasojajX1ErSc',
+    appId: '1:223103978767:ios:8af76615c6609f1bf3027a',
+    messagingSenderId: '223103978767',
+    projectId: 'flutter-instagram-clone-483f5',
+    storageBucket: 'flutter-instagram-clone-483f5.firebasestorage.app',
+    iosBundleId: 'com.example.instagramCloneFlutter',
+  );
+
+  static const FirebaseOptions windows = FirebaseOptions(
+    apiKey: 'AIzaSyDiVEn6-JFoO7bBh2lTN_UVG2-a2ipNATE',
+    appId: '1:223103978767:web:c0c91ca5787fa1e8f3027a',
+    messagingSenderId: '223103978767',
+    projectId: 'flutter-instagram-clone-483f5',
+    authDomain: 'flutter-instagram-clone-483f5.firebaseapp.com',
+    storageBucket: 'flutter-instagram-clone-483f5.firebasestorage.app',
+  );
 }
-
-
-/*
-
-import 'package:firebase_core/firebase_core.dart';
-import 'firebase_options.dart';
-
-// ...
-
-await Firebase.initializeApp(
-    options: DefaultFirebaseOptions.currentPlatform,
-);
- */
